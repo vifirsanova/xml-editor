@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<story>
+  <scene id="start" x="460" y="160">
+    <bg>images/thicket.png</bg>
+    <music />
+    <text>—</text>
+  </scene>
+</story>
